@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Math Game</string>
+    <string name="textQuestion">%1$d + %2$d</string>
+</resources>
